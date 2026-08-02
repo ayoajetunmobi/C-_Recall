@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Documents\\CSharp tutorials\\NEWTESTPROJ\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F8A9EC5D-9700-DDD1-4AF4-37D9F861B768}|NEWTESTPROJ.csproj|c:\\users\\hp\\documents\\csharp tutorials\\newtestproj\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8A9EC5D-9700-DDD1-4AF4-37D9F861B768}|NEWTESTPROJ.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8A9EC5D-9700-DDD1-4AF4-37D9F861B768}|NEWTESTPROJ.csproj|c:\\users\\hp\\documents\\csharp tutorials\\newtestproj\\latebind.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8A9EC5D-9700-DDD1-4AF4-37D9F861B768}|NEWTESTPROJ.csproj|solutionrelative:latebind.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LateBind.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\CSharp tutorials\\NEWTESTPROJ\\LateBind.cs",
+              "RelativeDocumentMoniker": "LateBind.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\CSharp tutorials\\NEWTESTPROJ\\LateBind.cs",
+              "RelativeToolTip": "LateBind.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAACYAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-19T12:26:42.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\CSharp tutorials\\NEWTESTPROJ\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\CSharp tutorials\\NEWTESTPROJ\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAFwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-19T12:21:16.438Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

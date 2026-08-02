@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Documents\\CSharp tutorials\\CsharpPracticals\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2096CF35-3E52-6069-20FA-0C192B5554AF}|CsharpPracticals.csproj|c:\\users\\hp\\documents\\csharp tutorials\\csharppracticals\\oopconcept.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2096CF35-3E52-6069-20FA-0C192B5554AF}|CsharpPracticals.csproj|solutionrelative:oopconcept.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2096CF35-3E52-6069-20FA-0C192B5554AF}|CsharpPracticals.csproj|c:\\users\\hp\\documents\\csharp tutorials\\csharppracticals\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2096CF35-3E52-6069-20FA-0C192B5554AF}|CsharpPracticals.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2096CF35-3E52-6069-20FA-0C192B5554AF}|CsharpPracticals.csproj|c:\\users\\hp\\documents\\csharp tutorials\\csharppracticals\\generics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2096CF35-3E52-6069-20FA-0C192B5554AF}|CsharpPracticals.csproj|solutionrelative:generics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2096CF35-3E52-6069-20FA-0C192B5554AF}|CsharpPracticals.csproj|c:\\users\\hp\\documents\\csharp tutorials\\csharppracticals\\structex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2096CF35-3E52-6069-20FA-0C192B5554AF}|CsharpPracticals.csproj|solutionrelative:structex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\CSharp tutorials\\CsharpPracticals\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\CSharp tutorials\\CsharpPracticals\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAO0AAAAAAAAAAAAAAPMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T08:33:05.134Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "structex.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\CSharp tutorials\\CsharpPracticals\\structex.cs",
+              "RelativeDocumentMoniker": "structex.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\CSharp tutorials\\CsharpPracticals\\structex.cs",
+              "RelativeToolTip": "structex.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAAAcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T21:15:55.993Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Generics.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\CSharp tutorials\\CsharpPracticals\\Generics.cs",
+              "RelativeDocumentMoniker": "Generics.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\CSharp tutorials\\CsharpPracticals\\Generics.cs",
+              "RelativeToolTip": "Generics.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T23:14:31.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OOPconcept.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\CSharp tutorials\\CsharpPracticals\\OOPconcept.cs",
+              "RelativeDocumentMoniker": "OOPconcept.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\CSharp tutorials\\CsharpPracticals\\OOPconcept.cs",
+              "RelativeToolTip": "OOPconcept.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAQwCgAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T23:02:46.914Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

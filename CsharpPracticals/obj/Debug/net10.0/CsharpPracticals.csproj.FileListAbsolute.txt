@@ -1,0 +1,28 @@
+C:\Users\HP\Documents\CsharpPracticals\bin\Debug\net10.0\CsharpPracticals.exe
+C:\Users\HP\Documents\CsharpPracticals\bin\Debug\net10.0\CsharpPracticals.deps.json
+C:\Users\HP\Documents\CsharpPracticals\bin\Debug\net10.0\CsharpPracticals.runtimeconfig.json
+C:\Users\HP\Documents\CsharpPracticals\bin\Debug\net10.0\CsharpPracticals.dll
+C:\Users\HP\Documents\CsharpPracticals\bin\Debug\net10.0\CsharpPracticals.pdb
+C:\Users\HP\Documents\CsharpPracticals\obj\Debug\net10.0\CsharpPracticals.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Documents\CsharpPracticals\obj\Debug\net10.0\CsharpPracticals.AssemblyInfoInputs.cache
+C:\Users\HP\Documents\CsharpPracticals\obj\Debug\net10.0\CsharpPracticals.AssemblyInfo.cs
+C:\Users\HP\Documents\CsharpPracticals\obj\Debug\net10.0\CsharpPracticals.csproj.CoreCompileInputs.cache
+C:\Users\HP\Documents\CsharpPracticals\obj\Debug\net10.0\CsharpPracticals.dll
+C:\Users\HP\Documents\CsharpPracticals\obj\Debug\net10.0\refint\CsharpPracticals.dll
+C:\Users\HP\Documents\CsharpPracticals\obj\Debug\net10.0\CsharpPracticals.pdb
+C:\Users\HP\Documents\CsharpPracticals\obj\Debug\net10.0\CsharpPracticals.genruntimeconfig.cache
+C:\Users\HP\Documents\CsharpPracticals\obj\Debug\net10.0\ref\CsharpPracticals.dll
+C:\Users\HP\Documents\CSharp tutorials\CsharpPracticals\obj\Debug\net10.0\CsharpPracticals.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Documents\CSharp tutorials\CsharpPracticals\obj\Debug\net10.0\CsharpPracticals.AssemblyInfoInputs.cache
+C:\Users\HP\Documents\CSharp tutorials\CsharpPracticals\obj\Debug\net10.0\CsharpPracticals.AssemblyInfo.cs
+C:\Users\HP\Documents\CSharp tutorials\CsharpPracticals\obj\Debug\net10.0\CsharpPracticals.csproj.CoreCompileInputs.cache
+C:\Users\HP\Documents\CSharp tutorials\CsharpPracticals\obj\Debug\net10.0\CsharpPracticals.dll
+C:\Users\HP\Documents\CSharp tutorials\CsharpPracticals\obj\Debug\net10.0\refint\CsharpPracticals.dll
+C:\Users\HP\Documents\CSharp tutorials\CsharpPracticals\obj\Debug\net10.0\CsharpPracticals.pdb
+C:\Users\HP\Documents\CSharp tutorials\CsharpPracticals\bin\Debug\net10.0\CsharpPracticals.exe
+C:\Users\HP\Documents\CSharp tutorials\CsharpPracticals\bin\Debug\net10.0\CsharpPracticals.deps.json
+C:\Users\HP\Documents\CSharp tutorials\CsharpPracticals\bin\Debug\net10.0\CsharpPracticals.runtimeconfig.json
+C:\Users\HP\Documents\CSharp tutorials\CsharpPracticals\bin\Debug\net10.0\CsharpPracticals.dll
+C:\Users\HP\Documents\CSharp tutorials\CsharpPracticals\bin\Debug\net10.0\CsharpPracticals.pdb
+C:\Users\HP\Documents\CSharp tutorials\CsharpPracticals\obj\Debug\net10.0\CsharpPracticals.genruntimeconfig.cache
+C:\Users\HP\Documents\CSharp tutorials\CsharpPracticals\obj\Debug\net10.0\ref\CsharpPracticals.dll

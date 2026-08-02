@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "CsharpPracticals/1.0.0": {
+        "runtime": {
+          "CsharpPracticals.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CsharpPracticals/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

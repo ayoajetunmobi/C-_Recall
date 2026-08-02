@@ -1,0 +1,101 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Documents\\CSharp tutorials\\CSHARPPART2PRACTICALS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6FAB0CAA-84F5-4DEB-8E6C-BEDC014415C2}|..\\NEWTESTPROJ\\NEWTESTPROJ.csproj|c:\\users\\hp\\documents\\csharp tutorials\\newtestproj\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15D236CE-7E6B-7F4B-C8F8-FD053D7DBBC8}|CSHARPPART2PRACTICALS.csproj|c:\\users\\hp\\documents\\csharp tutorials\\csharppart2practicals\\tasks.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{15D236CE-7E6B-7F4B-C8F8-FD053D7DBBC8}|CSHARPPART2PRACTICALS.csproj|solutionrelative:tasks.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15D236CE-7E6B-7F4B-C8F8-FD053D7DBBC8}|CSHARPPART2PRACTICALS.csproj|c:\\users\\hp\\documents\\csharp tutorials\\csharppart2practicals\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15D236CE-7E6B-7F4B-C8F8-FD053D7DBBC8}|CSHARPPART2PRACTICALS.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FAB0CAA-84F5-4DEB-8E6C-BEDC014415C2}|..\\NEWTESTPROJ\\NEWTESTPROJ.csproj|c:\\users\\hp\\documents\\csharp tutorials\\newtestproj\\newtestproj.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15D236CE-7E6B-7F4B-C8F8-FD053D7DBBC8}|CSHARPPART2PRACTICALS.csproj|c:\\users\\hp\\documents\\csharp tutorials\\csharppart2practicals\\classsample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15D236CE-7E6B-7F4B-C8F8-FD053D7DBBC8}|CSHARPPART2PRACTICALS.csproj|solutionrelative:classsample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "tasks.txt",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\CSharp tutorials\\CSHARPPART2PRACTICALS\\tasks.txt",
+              "RelativeDocumentMoniker": "tasks.txt",
+              "ToolTip": "C:\\Users\\HP\\Documents\\CSharp tutorials\\CSHARPPART2PRACTICALS\\tasks.txt",
+              "RelativeToolTip": "tasks.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-07-27T13:58:35.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NEWTESTPROJ.csproj",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\CSharp tutorials\\NEWTESTPROJ\\NEWTESTPROJ.csproj",
+              "RelativeDocumentMoniker": "..\\NEWTESTPROJ\\NEWTESTPROJ.csproj",
+              "ToolTip": "C:\\Users\\HP\\Documents\\CSharp tutorials\\NEWTESTPROJ\\NEWTESTPROJ.csproj",
+              "RelativeToolTip": "..\\NEWTESTPROJ\\NEWTESTPROJ.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-18T11:33:50.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\CSharp tutorials\\NEWTESTPROJ\\Program.cs",
+              "RelativeDocumentMoniker": "..\\NEWTESTPROJ\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\CSharp tutorials\\NEWTESTPROJ\\Program.cs",
+              "RelativeToolTip": "..\\NEWTESTPROJ\\Program.cs",
+              "ViewState": "AgIAADABAAAAAAAAAAAgwDkBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T20:10:32.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\CSharp tutorials\\CSHARPPART2PRACTICALS\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\CSharp tutorials\\CSHARPPART2PRACTICALS\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAACEBAAAAAAAAAAAAAB0BAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-04T22:31:58.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ClassSample.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\CSharp tutorials\\CSHARPPART2PRACTICALS\\ClassSample.cs",
+              "RelativeDocumentMoniker": "ClassSample.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\CSharp tutorials\\CSHARPPART2PRACTICALS\\ClassSample.cs",
+              "RelativeToolTip": "ClassSample.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T20:24:06.103Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

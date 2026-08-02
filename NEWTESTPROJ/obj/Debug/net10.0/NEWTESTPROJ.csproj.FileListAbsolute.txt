@@ -1,0 +1,17 @@
+C:\Users\HP\Documents\CSharp tutorials\NEWTESTPROJ\bin\Debug\net10.0\NEWTESTPROJ.exe
+C:\Users\HP\Documents\CSharp tutorials\NEWTESTPROJ\bin\Debug\net10.0\NEWTESTPROJ.deps.json
+C:\Users\HP\Documents\CSharp tutorials\NEWTESTPROJ\bin\Debug\net10.0\NEWTESTPROJ.runtimeconfig.json
+C:\Users\HP\Documents\CSharp tutorials\NEWTESTPROJ\bin\Debug\net10.0\NEWTESTPROJ.dll
+C:\Users\HP\Documents\CSharp tutorials\NEWTESTPROJ\bin\Debug\net10.0\NEWTESTPROJ.pdb
+C:\Users\HP\Documents\CSharp tutorials\NEWTESTPROJ\obj\Debug\net10.0\NEWTESTPROJ.csproj.AssemblyReference.cache
+C:\Users\HP\Documents\CSharp tutorials\NEWTESTPROJ\obj\Debug\net10.0\NEWTESTPROJ.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Documents\CSharp tutorials\NEWTESTPROJ\obj\Debug\net10.0\NEWTESTPROJ.AssemblyInfoInputs.cache
+C:\Users\HP\Documents\CSharp tutorials\NEWTESTPROJ\obj\Debug\net10.0\NEWTESTPROJ.AssemblyInfo.cs
+C:\Users\HP\Documents\CSharp tutorials\NEWTESTPROJ\obj\Debug\net10.0\NEWTESTPROJ.csproj.CoreCompileInputs.cache
+C:\Users\HP\Documents\CSharp tutorials\NEWTESTPROJ\obj\Debug\net10.0\NEWTESTP.20A18883.Up2Date
+C:\Users\HP\Documents\CSharp tutorials\NEWTESTPROJ\obj\Debug\net10.0\NEWTESTPROJ.dll
+C:\Users\HP\Documents\CSharp tutorials\NEWTESTPROJ\obj\Debug\net10.0\refint\NEWTESTPROJ.dll
+C:\Users\HP\Documents\CSharp tutorials\NEWTESTPROJ\obj\Debug\net10.0\NEWTESTPROJ.pdb
+C:\Users\HP\Documents\CSharp tutorials\NEWTESTPROJ\obj\Debug\net10.0\NEWTESTPROJ.genruntimeconfig.cache
+C:\Users\HP\Documents\CSharp tutorials\NEWTESTPROJ\obj\Debug\net10.0\ref\NEWTESTPROJ.dll
+C:\Users\HP\Documents\CSharp tutorials\NEWTESTPROJ\bin\Debug\net10.0\CSHARPPART2PRACTICALS.dll

@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>CSHARPPART2PRACTICALS</id>
+    <version>1.0.0</version>
+    <authors>CSHARPPART2PRACTICALS</authors>
+    <description>Package Description</description>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net10.0" />
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="C:\Users\HP\Documents\CSharp tutorials\CSHARP PART2 PRACTICALS\bin\Release\net10.0\CSHARPPART2PRACTICALS.runtimeconfig.json" target="lib\net10.0\CSHARPPART2PRACTICALS.runtimeconfig.json" />
+    <file src="C:\Users\HP\Documents\CSharp tutorials\CSHARP PART2 PRACTICALS\bin\Release\net10.0\CSHARPPART2PRACTICALS.dll" target="lib\net10.0\CSHARPPART2PRACTICALS.dll" />
+  </files>
+</package>

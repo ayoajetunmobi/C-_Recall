@@ -1,0 +1,6 @@
+C:\Users\HP\Documents\CSharp tutorials\NEWTESTPROJ\bin\release\net10.0\publish\NEWTESTPROJ.exe
+C:\Users\HP\Documents\CSharp tutorials\NEWTESTPROJ\bin\release\net10.0\publish\NEWTESTPROJ.dll
+C:\Users\HP\Documents\CSharp tutorials\NEWTESTPROJ\bin\release\net10.0\publish\NEWTESTPROJ.deps.json
+C:\Users\HP\Documents\CSharp tutorials\NEWTESTPROJ\bin\release\net10.0\publish\NEWTESTPROJ.runtimeconfig.json
+C:\Users\HP\Documents\CSharp tutorials\NEWTESTPROJ\bin\release\net10.0\publish\NEWTESTPROJ.pdb
+C:\Users\HP\Documents\CSharp tutorials\NEWTESTPROJ\bin\release\net10.0\publish\CSHARPPART2PRACTICALS.dll

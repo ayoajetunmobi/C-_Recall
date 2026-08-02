@@ -1,0 +1,14 @@
+C:\Users\HP\Documents\CSharp tutorials\CSHARP PART2 PRACTICALS\bin\Debug\net10.0\CSHARP PART2 PRACTICALS.exe
+C:\Users\HP\Documents\CSharp tutorials\CSHARP PART2 PRACTICALS\bin\Debug\net10.0\CSHARP PART2 PRACTICALS.deps.json
+C:\Users\HP\Documents\CSharp tutorials\CSHARP PART2 PRACTICALS\bin\Debug\net10.0\CSHARP PART2 PRACTICALS.runtimeconfig.json
+C:\Users\HP\Documents\CSharp tutorials\CSHARP PART2 PRACTICALS\bin\Debug\net10.0\CSHARP PART2 PRACTICALS.dll
+C:\Users\HP\Documents\CSharp tutorials\CSHARP PART2 PRACTICALS\bin\Debug\net10.0\CSHARP PART2 PRACTICALS.pdb
+C:\Users\HP\Documents\CSharp tutorials\CSHARP PART2 PRACTICALS\obj\Debug\net10.0\CSHARP PART2 PRACTICALS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Documents\CSharp tutorials\CSHARP PART2 PRACTICALS\obj\Debug\net10.0\CSHARP PART2 PRACTICALS.AssemblyInfoInputs.cache
+C:\Users\HP\Documents\CSharp tutorials\CSHARP PART2 PRACTICALS\obj\Debug\net10.0\CSHARP PART2 PRACTICALS.AssemblyInfo.cs
+C:\Users\HP\Documents\CSharp tutorials\CSHARP PART2 PRACTICALS\obj\Debug\net10.0\CSHARP PART2 PRACTICALS.csproj.CoreCompileInputs.cache
+C:\Users\HP\Documents\CSharp tutorials\CSHARP PART2 PRACTICALS\obj\Debug\net10.0\CSHARP PART2 PRACTICALS.dll
+C:\Users\HP\Documents\CSharp tutorials\CSHARP PART2 PRACTICALS\obj\Debug\net10.0\refint\CSHARP PART2 PRACTICALS.dll
+C:\Users\HP\Documents\CSharp tutorials\CSHARP PART2 PRACTICALS\obj\Debug\net10.0\CSHARP PART2 PRACTICALS.pdb
+C:\Users\HP\Documents\CSharp tutorials\CSHARP PART2 PRACTICALS\obj\Debug\net10.0\CSHARP PART2 PRACTICALS.genruntimeconfig.cache
+C:\Users\HP\Documents\CSharp tutorials\CSHARP PART2 PRACTICALS\obj\Debug\net10.0\ref\CSHARP PART2 PRACTICALS.dll
